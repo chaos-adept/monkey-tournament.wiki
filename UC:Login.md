@@ -28,10 +28,10 @@ Game
  User opens href with game link
 
 # Basic Flow:
-- VK User navigates to the game link
-- The System provides way to press login button
-- System redirects user to vk.com
-- the User enters his credentionals
-- the user confirms acces to his account from vk application(game)
-- VK redirects back to the game
-- user is able to see default screen (dashboard)
+1. VK User navigates to the game link
+1. The System provides way to press login button
+1. System redirects user to vk.com
+1. the User enters his credentionals
+1. the user confirms acces to his account from vk application(game)
+1. VK redirects back to the game
+1. user is able to see default screen (dashboard)
